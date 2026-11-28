@@ -15,7 +15,7 @@ Il modello commercializzato da TIM è identificato dalla sigla `ID525TM`.
 **Caratteristiche principali:**
 
 - **Rete mobile:** supporto 4G/LTE e 5G, con possibilità di utilizzare anche la modalità 5G SA.
-- **Aggregazione delle bande:** durante i miei test ho osservato una connessione con due bande LTE e una 5G contemporaneamente (2CA + 5G). Il risultato dipende dalla rete dell'operatore e dalla copertura.
+- **Aggregazione delle bande:** durante i miei test ho osservato una connessione con due bande LTE e una 5G contemporaneamente (2CA + 5G) o (3CA SOLO 4G). Il risultato dipende dalla rete dell'operatore e dalla copertura.
 - **Wi-Fi:** dual-band Wi-Fi 7, con frequenze a 2,4 GHz e 5 GHz. Non dispone della banda a 6 GHz.
 - **SIM:** uno slot Nano-SIM.
 - **Ethernet:** due porte LAN da 1 Gbps.
@@ -63,6 +63,7 @@ Un altro aspetto riguarda la selezione automatica dei canali. Il modem può util
 Non ho verificato il comportamento del sistema di rilevamento radar del modem, quindi non è possibile attribuire con certezza questi problemi alla gestione DFS.
 
 Per questo motivo consiglio di provare un canale non DFS (36, 40, 44 o 48) e una larghezza di banda di 80 MHz. Nel mio caso questa configurazione ha migliorato la compatibilità con diversi dispositivi.
+
 
 ---
 
@@ -174,5 +175,3 @@ Questa guida è frutto dei miei test e delle prove che ho effettuato direttament
 Se avete riscontrato comportamenti diversi, avete informazioni più precise o volete aggiungere qualcosa, sentitevi liberi di correggermi e contribuire alla guida. Ogni dettaglio in più è ben accetto!
 
 ---
-
-*Progetto indipendente, non affiliato a TIM o General Mobile.*
